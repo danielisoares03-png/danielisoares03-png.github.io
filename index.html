@@ -27,7 +27,7 @@ body{margin:0;background:#FBF6EE;font-family:-apple-system,BlinkMacSystemFont,"S
 <script>
 (function () {
   var alvo = document.getElementById('abre');
-  var url = 'https://kgvedggulqckxkwcrzap.supabase.co/storage/v1/object/public/app/page.html?v=9';
+  var url = 'https://kgvedggulqckxkwcrzap.supabase.co/storage/v1/object/public/app/page.html?v=10';
   fetch(url, { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('site'); return r.text(); })
     .then(function (html) { document.open(); document.write(html); document.close(); })
