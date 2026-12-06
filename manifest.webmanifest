@@ -1,0 +1,16 @@
+{
+  "name": "Papelaria Laços de Amor",
+  "short_name": "Laços de Amor",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF7F8",
+  "theme_color": "#C8748F",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "https://kgvedggulqckxkwcrzap.supabase.co/storage/v1/object/public/app/icon-512.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "https://kgvedggulqckxkwcrzap.supabase.co/storage/v1/object/public/app/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "https://kgvedggulqckxkwcrzap.supabase.co/storage/v1/object/public/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
